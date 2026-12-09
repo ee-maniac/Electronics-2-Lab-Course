@@ -23,7 +23,7 @@ This repository contains the simulation files, schematic capture, and Printed Ci
 | [`./spec`](./spec) | `Azelec2Project.pdf` | Official project specification and design requirements |
 | [`./sim`](./sim) | `PID_controller.asc` | LTspice circuit schematic and transient simulation model |
 | [`./pcb`](./pcb) | `Sharif_EE2LAB_Project.PrjPcb`, `Schematics.SchDoc`, `PCB.PcbDoc` | Altium Designer project, schematic capture, and PCB layout |
-| [`./docs`](./docs) | PDFs / Images / Report | Exported schematic/PCB views, simulation waveforms, and documentation |
+| [`./docs`](./docs) | Images | Exported schematic/PCB views |
 
 ---
 
