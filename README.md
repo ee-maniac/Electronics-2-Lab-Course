@@ -1,4 +1,4 @@
-# Electronics II Laboratory — Analog PID Controller & PCB Design
+# Electronics II Laboratory - Analog PID Controller & PCB Design
 
 **University:** Sharif University of Technology (SUT)  
 **Department:** Electrical Engineering  
